@@ -1,0 +1,16 @@
+h1{
+    color: brown;
+    font-size: 70px;
+    text-align: center;
+    border: 2px black;
+}
+p{
+    color: rgb(0, 0, 0);
+    height: auto;
+    width: 600px;
+    border: 20px rgb(211, 106, 106);
+    padding: 30px;
+    margin-bottom: 50px;
+    font-size: medium;
+
+}
